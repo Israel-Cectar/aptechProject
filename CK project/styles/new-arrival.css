@@ -1,0 +1,72 @@
+.new-arrival-background{
+    height: 70vh;
+    background-image: url('/background-images/new-arrival-background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 40px;
+
+}
+.left-block{
+    width: 470px;
+    line-height: 140px;
+    overflow-wrap: break-word;
+}
+.left-block p{
+    font-size: 130px;
+    font-family: 'Fahkwang', sans-serif;
+    color: white;
+    font-weight: 700;
+}
+.right-block p{
+    font-size: 23px;
+    font-weight: 600;
+    color: white;
+    width: 600px;
+
+    position: relative;
+    margin-top: 90px;
+}
+
+.right-block p::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -50px;
+    width: 100px;
+    height: 2px;
+    background-color: white;
+}
+.preview-collection-grid{
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 25px;
+    row-gap: 50px;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-bottom: 120px;
+}
+.preview-collection-grid img{
+    width: auto;
+    height: 376px;
+    object-fit: contain;
+}
+.preview-collection-grid img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.preview-collection-grid p{
+    margin-top: 10px;
+    font-family: 'Fahkwang', sans-serif;
+    font-weight: 600;
+}
+.img-container span{
+    font-family: 'Fahkwang', sans-serif;
+    color: rgb(128, 128, 128);
+    text-decoration: line-through;
+}

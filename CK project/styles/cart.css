@@ -1,0 +1,185 @@
+
+.cart-item img{
+    width: 90px;
+    height: 110px;
+    object-fit: cover;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+
+.cart-container {
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin: 80px 40px;
+
+}
+
+.cart-header,
+.cart-item {
+  display: grid;
+  grid-template-columns: 50px 100px 1fr 150px 120px 150px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid rgb(238, 238, 238);
+}
+
+.cart-header {
+  font-weight: bold;
+}
+
+.remove-btn {
+  cursor: pointer;
+  font-size: 18px;
+  color: rgb(153, 153, 153);
+}
+
+.remove-btn:hover {
+  color: rgb(0, 0, 0);
+}
+
+.price,
+.subtotal {
+  font-weight: 500;
+}
+
+input[type="number"] {
+  width: 70px;
+  padding: 8px;
+  text-align: center;
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.coupon-section {
+  display: flex;
+  gap: 10px;
+}
+
+.coupon-section input {
+  padding: 10px;
+  width: 200px;
+}
+.coupon-section input::placeholder{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.apply-btn {
+  border: 1px solid rgb(14, 14, 14);
+  background: transparent;
+  color: rgb(14, 14, 14);
+  font-weight: 700;
+  letter-spacing: 2px;
+  height: 50px;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease, color 0.3s;
+}
+.apply-btn:hover{
+    background-color: rgb(14, 14, 14);
+    color: white;
+}
+
+.update-btn {
+  background: transparent;
+  border: 1px solid rgb(130, 130, 130);
+  color: rgb(130, 130, 130);
+  letter-spacing: 1px;
+  padding: 14px 18px;
+}
+.update-btn:hover{
+    background-color: rgb(206, 191, 173);
+    color: rgb(236, 236, 236);
+}
+
+.total-section {
+  margin-top: 20px;
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Wrapper to push it to the right side */
+.cart-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 50px;
+}
+
+/* Main Box */
+.cart-totals {
+    width: 450px;
+    background: rgb(255, 255, 255);
+    padding: 40px;
+    border: 1px solid rgb(229, 229, 229);
+}
+
+/* Title */
+    .cart-totals h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;  
+    font-weight: 500;
+    color: rgb(44, 44, 44);
+    border-bottom: 1px solid rgb(229, 229, 229);
+}
+
+
+/* Row */
+.row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 20px 0;
+    color: rgb(68, 68, 68);
+}
+
+/* Divider line */
+.divider {
+    height: 1px;
+    background: rgb(229, 229, 229);
+}
+
+/* Total row */
+.total {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* Button */
+.checkout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid rgb(0, 0, 0);
+    background: transparent;
+    font-weight: 600;
+    margin-top: 18px;
+    color: black;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.checkout-btn:hover {
+    background: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+

@@ -1,0 +1,131 @@
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 260px;
+}
+.about p{
+    font-size: 140px;
+    font-weight: 600;
+    font-family: 'Fahkwang', sans-serif;
+}
+.ceo-fashion{
+    padding-left: 150px;
+    margin-bottom: 180px;
+}
+@media (max-width: 768px) {
+    .ceo-fashion{
+        padding: 40px;
+        margin: 0;
+    }
+    .ceo-fashion img{
+        width: 400px;
+        height: auto;
+    }
+}
+.ceo-fashion img{
+    width: 700px;
+    height: auto;
+    object-fit: cover;
+}
+.ceo-fashion h2{
+    font-family: 'Fahkwang', sans-serif;
+    font-size: 30px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+.ceo-fashion p{
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+.ceo-fashion .social-icons{
+    margin-top: 30px;
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+}
+.story-quote{
+    padding-left: 40px;
+    margin-bottom: 110px;
+}
+.story-quote h2{
+    font-weight: 600;
+    font-size: 22px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 32px;
+
+}
+.story-quote p{
+    margin-right: 120px;
+    line-height: 32px;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+.favourite-quote i{
+    font-size: 55px;
+    color: rgb(221, 209, 193);
+}
+.favourite-quote p{
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-bottom: 27px;
+}
+.favourite-quote{
+    padding-left: 40px;
+    padding-right: 95px;
+    margin-bottom: 70px;
+    line-height: 35px;
+}
+.favourite-quote img{
+    width: 142px;
+    height: 77px;
+}
+.achievement {
+    text-align: center;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Fahkwang', sans-serif;
+    letter-spacing: 2px;
+    position: relative;
+    margin-bottom: 60px;
+}
+.achievement::after{
+    position: absolute;
+    content: "";
+    height: 0.5px;
+    width: 50px;
+    transform: translate(-200px, 50px);
+    background-color: rgb(221, 209, 193);
+}
+.achievement-showcase{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.achievement-showcase img{
+    width: 200px;
+}
+.awards-section{
+    margin-bottom: 150px;
+}
+.myPhilosophy{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+.myPhilosophy h2{
+    margin-top: 0;
+    font-family: 'Fahkwang', sans-serif;
+    letter-spacing: 0.5px;
+}
+.myPhilosophy p{
+    width: 780px;
+}
+.philo-quote p{
+    margin-bottom: 17px;
+    font-family: "Montserrat", sans-serif;
+    font-size:19px;
+    letter-spacing: 1px;
+    line-height: 30px;
+}
